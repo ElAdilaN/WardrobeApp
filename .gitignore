@@ -1,0 +1,17 @@
+# User secrets
+appsettings.json
+secrets.json
+*.user
+efpt.config.json.user
+Wardrobe.csproj.user
+
+# Build directories
+bin/
+obj/
+
+# IDE
+.vs/
+.idea/
+
+# Logs
+*.log
